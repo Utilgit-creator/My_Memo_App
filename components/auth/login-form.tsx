@@ -27,9 +27,10 @@ export function LoginForm() {
     e.preventDefault()
     setError(null)
     setPending(true)
+    const normalizedEmail = email.trim().toLowerCase()
     try {
       const res = await signIn("credentials", {
-        email: email.trim(),
+        email: normalizedEmail,
         password,
         redirect: false,
       })

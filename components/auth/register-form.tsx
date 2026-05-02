@@ -54,7 +54,7 @@ export function RegisterForm() {
       }
 
       const sign = await signIn("credentials", {
-        email: email.trim(),
+        email: email.trim().toLowerCase(),
         password,
         redirect: false,
       })

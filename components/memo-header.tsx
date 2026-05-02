@@ -54,7 +54,9 @@ export function MemoHeader({ searchQuery, onSearchChange, onNewMemo }: MemoHeade
                 variant="outline"
                 size="sm"
                 className="inline-flex"
-                onClick={() => signOut({ callbackUrl: '/login' })}
+                onClick={() =>
+                  void signOut({ callbackUrl: '/login', redirect: true })
+                }
               >
                 로그아웃
               </Button>
